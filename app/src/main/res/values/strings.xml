@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">واژه‌یار</string>
+    <string name="reminder_channel_name">یادآور یادگیری روزانه</string>
+    <string name="reminder_channel_desc">یادآور روزانه برای یادگیری و مرور واژه‌های انگلیسی در واژه‌یار</string>
+</resources>
